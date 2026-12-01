@@ -11,6 +11,7 @@ Ensure you have these dependencies that is required for the installation:
 * **Quickshell**
 * **Hyprpicker** -> requires **Hyprland**
 * **wl-copy**
+* **uv** -> [Optional for python venv, building]
 
 > [!NOTE]
 > Install it via your system's package manager.
