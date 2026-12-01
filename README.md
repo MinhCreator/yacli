@@ -1,5 +1,5 @@
 # [ Yacli ]
-> a CLI tool for **Yamd3s**
+> a CLI tool for **Yamd3s** maintained by MinhCreator
 
 ---
 
